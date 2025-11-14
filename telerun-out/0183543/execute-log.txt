@@ -1,0 +1,9 @@
+
+
+Running Swizzle WGMMA M=64, N=8, K-32...
+
+
+First mismatch at (0, 0): CPU=104, GPU=0
+Incorrect output!
+
+
