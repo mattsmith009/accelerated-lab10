@@ -1,0 +1,7 @@
+
+
+Running No Swizzle WGMMA M=64, N=8, K=16...
+
+Correct output!
+
+
